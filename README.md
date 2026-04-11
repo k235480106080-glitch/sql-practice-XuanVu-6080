@@ -1,3 +1,3 @@
-1. Cài đặt SQL Server 2025 Developer
-<img width="2879" height="1799" alt="image" src="https://github.com/user-attachments/assets/32d823c0-d8f6-4c5e-9bba-e1e1c4c05016" />
-<img width="2879" height="1799" alt="image" src="https://github.com/user-attachments/assets/5134a7c2-fe94-4c54-b19a-ac8ece0efe63" />
+1. Cài đặt SQL Server 2025, phiên bản Developer
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a52059c8-256d-4d13-b182-d46423934431" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/45206adc-e0b4-437a-ade6-7b7f903df115" />
