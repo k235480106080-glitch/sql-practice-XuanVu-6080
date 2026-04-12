@@ -39,6 +39,7 @@
 16. Phục hồi và kiểm chứng kết quả 
 <img width="1366" height="768" alt="{92131439-989E-4E13-9034-C1F5A051C35A}" src="https://github.com/user-attachments/assets/eaa26409-9524-4658-badc-e0cbb57eedf1" />
 17. Upload và hoàn thiện báo cáo
+<img width="1366" height="768" alt="{661397E4-A930-407A-8650-D8ED97427C37}" src="https://github.com/user-attachments/assets/2ae63842-ab20-4e62-b039-c37d5a63c414" />
 
 
 
